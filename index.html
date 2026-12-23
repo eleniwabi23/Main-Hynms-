@@ -81,7 +81,11 @@
     
   </section>
 
-  <div class="workspace">
+        <label class="sectionPicker" for="sectionSelect">
+        <span>የበአላት ማውጫ</span>
+        <select id="sectionSelect"><option value="">ሁሉም በአላት</option></select>
+      </label>
+      <div class="workspace">
     <section class="library card" id="library" aria-labelledby="libTitle">
       <div class="sectionHead">
         <div><span class="eyebrow dark">COLLECTION</span><h2 id="libTitle">መዝሙሮች</h2></div>
@@ -96,11 +100,7 @@
         <button id="all" class="selected" type="button" aria-pressed="true">All hymns</button>
         <button id="fav" type="button" aria-pressed="false">Favorites <span id="favCount" class="badge">0</span></button>
       </div>
-      <label class="sectionPicker" for="sectionSelect">
-        <span>የበአላት ማውጫ</span>
-        <select id="sectionSelect"><option value="">ሁሉም በአላት</option></select>
-      </label>
-      <div id="list" class="list" role="list"></div>
+<div id="list" class="list" role="list"></div>
       <div id="empty" class="empty" hidden><p id="emptyText">No hymns found.</p></div>
     </section>
 
