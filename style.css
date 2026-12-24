@@ -567,3 +567,31 @@ body{letter-spacing:.005em}
 .pwaActions button{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .pwaActions button:hover{background:var(--accent-hover)}
 @media(max-width:560px){.hymnEntry>.detail{padding:12px}.sectionSongs{padding:6px}}
+/* Church badge palette */
+:root{
+  --bg:#f7f1e8;--surface:#fff8ed;--surface-2:#f0e5d7;--surface-3:#f6ecdf;
+  --ink:#30231e;--muted:#705b4d;--line:#e2d2bf;
+  --accent:#702425;--accent-hover:#893336;--accent-ink:#702425;
+  --on-accent:#fffaf1;--gold:#b58a4c;--badge-bg:#702425;--badge-ink:#fff1d3;
+  --track:#e5d5c5;--focus:#a9476c;
+  --mast:#481719;--hero-a:#481719;--hero-b:#702425;
+  --shadow:0 8px 24px rgb(73 50 32 / .09);
+}
+:root[data-theme=dark]{
+  --bg:#101b27;--surface:#192839;--surface-2:#22364a;--surface-3:#293e53;
+  --ink:#edf4fa;--muted:#b6c9da;--line:#354e65;
+  --accent:#d6a467;--accent-hover:#edc28a;--accent-ink:#f1c58d;
+  --on-accent:#24160f;--track:#354e65;--focus:#9bc8ec;
+  --mast:#281116;--hero-a:#481719;--hero-b:#702425;
+}
+.mast{background:#702425;border-bottom:2px solid #b58a4c}
+.sectionPicker{background:linear-gradient(120deg,#702425,#481719);border-color:#b58a4c}
+.sectionPicker select,[data-theme=dark] .sectionPicker select{background:#fff8ed;color:#4c2033;border-color:#d6aa63}
+.sectionGroup>summary{border-left:3px solid #b58a4c}
+.sectionGroup[open]>summary{background:var(--surface-2)}
+.hymnEntry>.detail{border-color:var(--line)}
+.lyrics{border-color:var(--line)}
+.pwaPanel{background:var(--surface);border-color:var(--line)}
+.pwaActions button{background:#702425;color:#fffaf1;border-color:#702425}
+.pwaActions button:hover{background:#893336}
+.photoThumb{border-color:#d6aa63}
