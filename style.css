@@ -515,3 +515,18 @@ dialog::backdrop { background: rgb(15 8 6 / 0.6); }
   min-height:46px;font-size:16px;font-weight:600;
   background:#fff7e8;color:#402821;border:1px solid #d6aa63;
 }
+.hymnEntry{min-width:0}
+.inlineLyrics{margin:4px 8px 8px 14px;color:var(--muted,#735e55)}
+.inlineLyrics summary{cursor:pointer;font-size:14px;font-weight:600}
+.inlineLyricsBody{white-space:pre-line;line-height:1.9;padding:0 10px;overflow-wrap:anywhere}
+.inlineLyricsBody p{margin:8px 0}
+
+.fullHymn{padding:10px;white-space:normal}
+.inlineCover{display:block;width:100%;max-width:300px;max-height:340px;object-fit:contain;border-radius:12px;margin:8px auto}
+.inlinePlayer{width:100%;margin:10px 0}
+.fullHymn p{white-space:pre-line;line-height:1.9}
+
+/* The full player belongs to the selected hymn in the index. */
+.workspace{grid-template-columns:minmax(0,1fr)}
+.hymnEntry>.detail{position:static;grid-row:auto;margin:8px 0 14px;padding:18px;border:1px solid var(--line,#e8ddd0);border-radius:16px;max-height:none;overflow:visible}
+.hymnEntry>.detail[hidden],.workspace>.detail[hidden]{display:none!important}

@@ -191,6 +191,8 @@
     return song.lyrics.flat().find(line => line.toLocaleLowerCase().includes(q)) || null;
   }
 
+
+
   function buildRow(song, q) {
     const row = document.createElement("div");
     row.className = "row" + (song.index === state.current ? " active" : "");
@@ -243,12 +245,28 @@
     heart.addEventListener("click", () => toggleFavorite(song, { refocus: true }));
 
     row.append(choose, heart);
-    return row;
+    const entry = document.createElement("div");
+    entry.className = "hymnEntry";
+    entry.append(row);
+    if (song.index === state.current) {
+      const panel = $("detail");
+      if (panel) {
+        panel.hidden = false;
+        entry.append(panel);
+      }
+    }
+    return entry;
   }
 
   function renderList({ focusId = null } = {}) {
     const q = state.query;
     const list = $("list");
+    const panel = $("detail");
+    if (panel) {
+      // Keep the single, fully functional player alive while rebuilding the list.
+      document.querySelector(".workspace").append(panel);
+      panel.hidden = true;
+    }
     list.replaceChildren();
     const rows = library.filter(s =>
       (state.filter === "all" || state.favorites.has(s.id)) && (state.section === "" || String(s.section) === state.section) && (!q || s.search.includes(q)));
