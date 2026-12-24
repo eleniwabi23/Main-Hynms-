@@ -595,3 +595,14 @@ body{letter-spacing:.005em}
 .pwaActions button{background:#702425;color:#fffaf1;border-color:#702425}
 .pwaActions button:hover{background:#893336}
 .photoThumb{border-color:#d6aa63}
+/* Display artwork in its original proportions. */
+.cover.artworkCover{display:block;width:min(100%,800px);max-width:100%;height:auto;aspect-ratio:auto;overflow:visible;background:none;box-shadow:none;border-radius:0}
+.cover.artworkCover[hidden]{display:none!important}
+.artworkCover img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:0}
+.inlineCover{width:100%;max-width:800px;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;border-radius:0}
+.photoThumb img{object-fit:contain;border-radius:0}
+.hero{background-size:100% 100%,contain;background-position:center,right center;background-repeat:no-repeat}
+@media(max-width:560px){.hero{background-position:center,right center}}
+/* Restore the full-width header cover. */
+.hero{background-size:100% 100%,cover;background-position:center,center 25%;background-repeat:no-repeat}
+@media(max-width:560px){.hero{background-position:center,center 25%}}
