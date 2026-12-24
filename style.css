@@ -5,26 +5,26 @@
 
 :root {
   color-scheme: light;
-  --bg: #faf6ef;
-  --surface: #fffdf9;
-  --surface-2: #f4ece1;
-  --surface-3: #fbf0e3;
-  --ink: #30211d;
-  --muted: #6b564d;
-  --line: #e8ddd0;
-  --accent: #642a26;
-  --accent-hover: #7a3730;
-  --on-accent: #fff7ea;
-  --accent-ink: #642a26;
+  --bg: #fbf6f5;
+  --surface: #fffdfb;
+  --surface-2: #f5e8eb;
+  --surface-3: #faedf0;
+  --ink: #301d27;
+  --muted: #70525f;
+  --line: #e8d6dc;
+  --accent: #681d39;
+  --accent-hover: #84294b;
+  --on-accent: #fff7ef;
+  --accent-ink: #681d39;
   --gold: #d6aa63;
-  --badge-bg: #642a26;
+  --badge-bg: #681d39;
   --badge-ink: #f7d69b;
-  --track: #e3d6c6;
-  --focus: #b67732;
+  --track: #e5d1d8;
+  --focus: #a9476c;
   --shadow: 0 10px 30px rgb(73 50 32 / 0.08);
-  --mast: #281a17;
-  --hero-a: #40221e;
-  --hero-b: #75352b;
+  --mast: #351122;
+  --hero-a: #46172a;
+  --hero-b: #762742;
   --lyric-scale: 1;
   --sans: "Noto Sans Ethiopic", "Nyala", "Abyssinica SIL", "Ebrima", system-ui, -apple-system, "Segoe UI", sans-serif;
   --serif: "Noto Serif Ethiopic", "Nyala", "Abyssinica SIL", Georgia, serif;
@@ -32,23 +32,23 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #150e0c;
-  --surface: #201613;
-  --surface-2: #2b1f1b;
-  --surface-3: #33241f;
-  --ink: #f4e8d8;
-  --muted: #bba797;
-  --line: #3a2b25;
+  --bg: #190e15;
+  --surface: #25141e;
+  --surface-2: #321c29;
+  --surface-3: #3b2230;
+  --ink: #f6e5eb;
+  --muted: #c8acba;
+  --line: #482b3a;
   --accent: #d6aa63;
   --accent-hover: #e4bd7c;
-  --on-accent: #2a1a14;
+  --on-accent: #301322;
   --accent-ink: #e2b872;
-  --track: #4a3a33;
+  --track: #523342;
   --focus: #e2b872;
   --shadow: 0 10px 30px rgb(0 0 0 / 0.35);
-  --mast: #100a08;
-  --hero-a: #2f1815;
-  --hero-b: #5a2a22;
+  --mast: #140911;
+  --hero-a: #351324;
+  --hero-b: #64203a;
 }
 
 /* ---------- Base ---------- */
@@ -324,7 +324,7 @@ input[type="range"]:disabled { cursor: not-allowed; }
   padding: 7px 30px 7px 14px; font-size: 13px; font-weight: 600; cursor: pointer; border-radius: 30px;
   background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23888'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E") no-repeat right 8px center / 16px;
 }
-.selectChip select option { color: #30211d; }
+.selectChip select option { color: #301d27; }
 .volume { display: flex; align-items: center; gap: 6px; flex: 1 1 130px; min-width: 120px; }
 .volume .iconBtn { background: transparent; }
 
@@ -356,7 +356,7 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding: 22px
   transition: opacity 0.2s, transform 0.2s;
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
-:root[data-theme="dark"] .toast { background: #f4e8d8; color: #2a1a14; }
+:root[data-theme="dark"] .toast { background: #f6e5eb; color: #301322; }
 
 dialog {
   border: 1px solid var(--line); border-radius: 18px;
@@ -434,8 +434,8 @@ dialog::backdrop { background: rgb(15 8 6 / 0.6); }
   .lyrics { border-top: 1px solid #999; }
 }
 
-.pwaPanel{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;margin-top:16px;border:1px solid var(--line,#d8cbb9);border-radius:16px;background:var(--paper,#faf6ef);color:var(--ink,#30211d)}
-.pwaPanel p{font-size:13px;margin:4px 0 0}.pwaActions{display:flex;gap:8px;flex-wrap:wrap}.pwaActions button{font:inherit;font-size:13px;border:1px solid #a77b51;border-radius:20px;padding:9px 14px;background:#642a26;color:#fff4df;cursor:pointer}.pwaActions button:disabled{opacity:.55;cursor:not-allowed}[data-theme=dark] .pwaPanel{background:#30211d;color:#fff4df}
+.pwaPanel{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;margin-top:16px;border:1px solid var(--line,#d8cbb9);border-radius:16px;background:var(--paper,#fbf6f5);color:var(--ink,#301d27)}
+.pwaPanel p{font-size:13px;margin:4px 0 0}.pwaActions{display:flex;gap:8px;flex-wrap:wrap}.pwaActions button{font:inherit;font-size:13px;border:1px solid #a77b51;border-radius:20px;padding:9px 14px;background:#681d39;color:#fff4df;cursor:pointer}.pwaActions button:disabled{opacity:.55;cursor:not-allowed}[data-theme=dark] .pwaPanel{background:#301d27;color:#fff4df}
 @media(max-width:700px){.pwaPanel{align-items:flex-start;flex-direction:column}}
 @media print{.pwaPanel{display:none}}
 
@@ -444,11 +444,11 @@ dialog::backdrop { background: rgb(15 8 6 / 0.6); }
 .heroArtwork{width:clamp(140px,23vw,260px);aspect-ratio:1;object-fit:contain;position:relative;border-radius:16px;box-shadow:0 8px 24px #1e100c55;border:1px solid #d6aa6380}
 .heroText{min-width:0}
 @media(max-width:560px){.hero{flex-wrap:wrap}.heroArtwork{width:100%;max-width:240px;align-self:center;margin:auto}.churchBadge{width:44px;height:44px}}
-.artworkCover{aspect-ratio:1;max-width:380px;margin:14px auto 18px;overflow:hidden;background:#40221e;padding:0}
+.artworkCover{aspect-ratio:1;max-width:380px;margin:14px auto 18px;overflow:hidden;background:#46172a;padding:0}
 .artworkCover img{width:100%;height:100%;object-fit:contain;display:block}
 /* Artwork behind the collection heading */
 .hero{
-  background-color:#40221e;
+  background-color:#46172a;
   background-image:linear-gradient(90deg,rgba(46,24,21,.98) 0%,rgba(56,27,23,.94) 36%,rgba(66,31,25,.65) 65%,rgba(49,24,20,.24) 100%),url("icons/header-art.png");
   background-size:cover;
   background-position:center, right 40%;
@@ -460,26 +460,26 @@ dialog::backdrop { background: rgb(15 8 6 / 0.6); }
   .hero{min-height:200px;background-image:linear-gradient(90deg,rgba(46,24,21,.95),rgba(46,24,21,.63)),url("icons/header-art.png");background-position:center,65% center}
 }
 /* Grouped index */
-.sectionGroup{border:1px solid var(--line,#e8ddd0);border-radius:12px;overflow:hidden}
-.sectionGroup>summary{cursor:pointer;padding:12px;font-weight:600;color:var(--accent,#642a26)}
+.sectionGroup{border:1px solid var(--line,#e8d6dc);border-radius:12px;overflow:hidden}
+.sectionGroup>summary{cursor:pointer;padding:12px;font-weight:600;color:var(--accent,#681d39)}
 .sectionSongs{display:grid;gap:8px;padding:0 8px 8px}
 .sectionIntro{white-space:pre-line;line-height:1.8;margin:4px 8px;font-size:14px}
 
 .photoGallery{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:4px 0 12px}
-.photoCaption{width:100%;color:var(--muted,#735e55)}
-.photoThumb{padding:2px;border:1px solid #b99b78;border-radius:8px;background:transparent;cursor:pointer}
+.photoCaption{width:100%;color:var(--muted,#70525f)}
+.photoThumb{padding:2px;border:1px solid #c7a5b5;border-radius:8px;background:transparent;cursor:pointer}
 .photoThumb img{width:42px;height:42px;object-fit:cover;display:block;border-radius:5px}
 
 .artworkCover[hidden]{display:none!important}
 .photoGallery:empty{display:none}
 
-.sectionPicker{display:flex;flex-direction:column;gap:6px;margin:12px 0;color:var(--ink,#30211d);font-size:14px;font-weight:600}
-.sectionPicker select{font:inherit;font-weight:400;width:100%;padding:10px 12px;border:1px solid #bfae99;border-radius:12px;background:var(--card,#fffdf9);color:#402821}
-[data-theme=dark] .sectionPicker select{background:#30211d;color:#fff4df}
+.sectionPicker{display:flex;flex-direction:column;gap:6px;margin:12px 0;color:var(--ink,#301d27);font-size:14px;font-weight:600}
+.sectionPicker select{font:inherit;font-weight:400;width:100%;padding:10px 12px;border:1px solid #cdaebc;border-radius:12px;background:var(--card,#fffdfb);color:#4c2033}
+[data-theme=dark] .sectionPicker select{background:#301d27;color:#fff4df}
 
 /* Main cover artwork */
 .hero{
-  background-color:#40221e;
+  background-color:#46172a;
   background-image:linear-gradient(90deg,rgba(46,24,21,.99) 0%,rgba(56,27,23,.96) 38%,rgba(66,31,25,.65) 65%,rgba(49,24,20,.15) 100%),url("icons/header-art.png");
   background-size:100% 100%,auto 135%;
   background-repeat:no-repeat;
@@ -490,14 +490,14 @@ dialog::backdrop { background: rgb(15 8 6 / 0.6); }
 }
 /* Full-width cover background */
 .hero{
-  background-image:linear-gradient(90deg,rgba(35,19,17,.86) 0%,rgba(43,22,19,.66) 42%,rgba(43,22,19,.28) 100%),url("icons/header-art.png");
+  background-image:linear-gradient(90deg,rgba(47,13,31,.86) 0%,rgba(65,18,39,.66) 42%,rgba(65,18,39,.28) 100%),url("icons/header-art.png");
   background-size:cover,cover;
   background-position:center,center 25%;
   background-repeat:no-repeat;
 }
 @media(max-width:560px){
   .hero{
-    background-image:linear-gradient(90deg,rgba(35,19,17,.82),rgba(43,22,19,.40)),url("icons/header-art.png");
+    background-image:linear-gradient(90deg,rgba(47,13,31,.82),rgba(65,18,39,.40)),url("icons/header-art.png");
     background-size:cover,cover;
     background-position:center,center 25%;
   }
@@ -506,17 +506,17 @@ dialog::backdrop { background: rgb(15 8 6 / 0.6); }
 .sectionPicker{
   gap:10px;margin:18px 0;padding:16px;
   border:2px solid #d6aa63;border-radius:16px;
-  background:linear-gradient(135deg,#642a26,#38201d);
+  background:linear-gradient(135deg,#681d39,#43172b);
   color:#fff4df;box-shadow:0 5px 16px #49241d30;
 }
 .sectionPicker>span{font-size:20px;font-weight:700;letter-spacing:.02em;color:#ffdf9b}
 .sectionPicker>span::before{content:"☰";margin-right:9px;font-size:19px}
 .sectionPicker select,[data-theme=dark] .sectionPicker select{
   min-height:46px;font-size:16px;font-weight:600;
-  background:#fff7e8;color:#402821;border:1px solid #d6aa63;
+  background:#fff5f6;color:#4c2033;border:1px solid #d6aa63;
 }
 .hymnEntry{min-width:0}
-.inlineLyrics{margin:4px 8px 8px 14px;color:var(--muted,#735e55)}
+.inlineLyrics{margin:4px 8px 8px 14px;color:var(--muted,#70525f)}
 .inlineLyrics summary{cursor:pointer;font-size:14px;font-weight:600}
 .inlineLyricsBody{white-space:pre-line;line-height:1.9;padding:0 10px;overflow-wrap:anywhere}
 .inlineLyricsBody p{margin:8px 0}
@@ -528,5 +528,42 @@ dialog::backdrop { background: rgb(15 8 6 / 0.6); }
 
 /* The full player belongs to the selected hymn in the index. */
 .workspace{grid-template-columns:minmax(0,1fr)}
-.hymnEntry>.detail{position:static;grid-row:auto;margin:8px 0 14px;padding:18px;border:1px solid var(--line,#e8ddd0);border-radius:16px;max-height:none;overflow:visible}
+.hymnEntry>.detail{position:static;grid-row:auto;margin:8px 0 14px;padding:18px;border:1px solid var(--line,#e8d6dc);border-radius:16px;max-height:none;overflow:visible}
 .hymnEntry>.detail[hidden],.workspace>.detail[hidden]{display:none!important}
+
+/* Burgundy palette and finishing */
+:root{
+  --bg:#fbf6f5;--surface:#fffdfb;--surface-2:#f5e8eb;--surface-3:#faedf0;
+  --ink:#301d27;--muted:#70525f;--line:#e8d6dc;
+  --accent:#681d39;--accent-hover:#84294b;--accent-ink:#681d39;
+  --on-accent:#fff8f3;--gold:#d6aa63;--badge-bg:#681d39;--badge-ink:#ffe0a5;
+  --mast:#351122;--hero-a:#46172a;--hero-b:#762742;
+  --track:#e5d1d8;--focus:#a9476c;--shadow:0 8px 24px rgb(75 25 46 / .08);
+}
+:root[data-theme=dark]{
+  --bg:#190e15;--surface:#25141e;--surface-2:#321c29;--surface-3:#3b2230;
+  --ink:#f6e5eb;--muted:#c8acba;--line:#482b3a;
+  --accent:#e2b872;--accent-hover:#f2ca86;--accent-ink:#f2ca86;
+  --on-accent:#301322;--mast:#140911;--hero-a:#351324;--hero-b:#64203a;
+  --track:#523342;--focus:#e2b872;
+}
+body{letter-spacing:.005em}
+.mast{border-bottom:1px solid #d6aa6355}
+.hero{border:1px solid #d6aa6355;box-shadow:var(--shadow)}
+.hero h1{text-wrap:balance;letter-spacing:-.02em}
+.hero p{line-height:1.75;max-width:65ch}
+.card{border-color:var(--line);box-shadow:var(--shadow)}
+.sectionPicker{background:linear-gradient(135deg,#681d39,#43172b);border-color:var(--gold)}
+.sectionPicker select,[data-theme=dark] .sectionPicker select{background:#fff5f6;color:#4c2033}
+.sectionGroup{border-color:var(--line);background:var(--surface)}
+.sectionGroup>summary{padding:14px 16px;color:var(--accent-ink);transition:background .18s}
+.sectionGroup>summary:hover,.sectionGroup[open]>summary{background:var(--surface-2)}
+.sectionSongs{padding:10px;gap:10px}
+.hymnEntry>.detail{background:var(--surface);border-color:var(--line);box-shadow:0 4px 14px rgb(75 25 46 / .06)}
+.detail h2{color:var(--accent-ink);line-height:1.4}
+.artworkCover img{border-radius:14px}
+.lyrics .stanza{line-height:1.95;max-width:75ch}
+.pwaPanel{background:var(--surface);border-color:var(--line)}
+.pwaActions button{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.pwaActions button:hover{background:var(--accent-hover)}
+@media(max-width:560px){.hymnEntry>.detail{padding:12px}.sectionSongs{padding:6px}}
