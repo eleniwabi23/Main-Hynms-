@@ -68,6 +68,7 @@
   const savedRate = store.get("mezmur-rate", 1);
   const state = {
     current: 0,
+    detailExpanded: true,
     filter: "all",
     section: "",
     query: "",
@@ -202,6 +203,8 @@
     const choose = document.createElement("button");
     choose.type = "button";
     choose.className = "choose";
+    choose.setAttribute("aria-controls", "detail");
+    choose.setAttribute("aria-expanded", String(song.index === state.current && state.detailExpanded));
     if (song.index === state.current) choose.setAttribute("aria-current", "true");
 
     const badge = document.createElement("span");
@@ -233,7 +236,16 @@
     }
     info.append(name, sub);
     choose.append(badge, info);
-    choose.addEventListener("click", () => selectSong(song.index, { autoplay: true }));
+    choose.addEventListener("click", () => {
+      if (song.index === state.current) {
+        state.detailExpanded = !state.detailExpanded;
+        renderList();
+        const activeChoose = $("list").querySelector(".row.active .choose");
+        if (activeChoose) activeChoose.focus({ preventScroll: true });
+      } else {
+        selectSong(song.index, { autoplay: true });
+      }
+    });
 
     const saved = state.favorites.has(song.id);
     const heart = document.createElement("button");
@@ -248,7 +260,7 @@
     const entry = document.createElement("div");
     entry.className = "hymnEntry";
     entry.append(row);
-    if (song.index === state.current) {
+    if (song.index === state.current && state.detailExpanded) {
       const panel = $("detail");
       if (panel) {
         panel.hidden = false;
@@ -421,6 +433,7 @@
       if (state.history.length > 100) state.history.shift();
     }
     state.current = index;
+    state.detailExpanded = true;
     shuffleBag = shuffleBag.filter(s => s !== song);
     audio.pause();
 
